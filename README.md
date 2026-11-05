@@ -66,7 +66,7 @@ npm run dev
 ```bash
 curl -X POST http://localhost:8000/api/analyses \
   -H "Content-Type: application/json" \
-  -d "{\"ticker\":\"TSLA\",\"company_name\":\"Tesla Inc.\",\"years\":[2023,2024,2025]}"
+  -d "{\"ticker\":\"ACME\",\"company_name\":\"Acme Holdings\",\"years\":[2023,2024,2025]}"
 ```
 
 Approve a generated report:

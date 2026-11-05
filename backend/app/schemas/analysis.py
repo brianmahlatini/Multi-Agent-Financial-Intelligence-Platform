@@ -2,8 +2,8 @@ from pydantic import BaseModel, Field
 
 
 class AnalysisRequest(BaseModel):
-    ticker: str = Field(..., min_length=1, max_length=16, examples=["TSLA"])
-    company_name: str = Field(..., min_length=1, examples=["Tesla Inc."])
+    ticker: str = Field(..., min_length=1, max_length=16, examples=["ACME"])
+    company_name: str = Field(..., min_length=1, examples=["Acme Holdings"])
     years: list[int] = Field(default_factory=lambda: [2023, 2024, 2025], min_length=2)
     focus_areas: list[str] = Field(default_factory=lambda: ["liquidity", "profitability", "leverage", "growth"])
 

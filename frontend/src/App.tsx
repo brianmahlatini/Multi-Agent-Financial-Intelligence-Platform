@@ -6,8 +6,8 @@ import { AnalysisResponse, createAnalysis } from "./lib/api";
 const focusOptions = ["liquidity", "profitability", "leverage", "growth", "cash_flow"];
 
 export function App() {
-  const [ticker, setTicker] = useState("TSLA");
-  const [companyName, setCompanyName] = useState("Tesla Inc.");
+  const [ticker, setTicker] = useState("ACME");
+  const [companyName, setCompanyName] = useState("Acme Holdings");
   const [years, setYears] = useState("2023,2024,2025");
   const [focusAreas, setFocusAreas] = useState<string[]>(["liquidity", "profitability", "leverage", "growth"]);
   const [analysis, setAnalysis] = useState<AnalysisResponse | null>(null);
