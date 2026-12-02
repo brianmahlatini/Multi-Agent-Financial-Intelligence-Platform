@@ -1,5 +1,7 @@
 # Multi-Agent Financial Intelligence Platform
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 Multi-Agent Financial Intelligence Platform is a production-style AI analyst workspace for company research, financial statement analysis, risk review, and executive report generation. It coordinates specialized agents for research, data processing, ratio analysis, risk detection, and approval-ready reporting.
 
 The application is built as three containerized services:
